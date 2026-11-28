@@ -1,0 +1,118 @@
+/* where ads are supposed to be */
+.rightbar {
+    display: none
+}
+
+/* fondo general estilo HaxBall */
+body {
+  background-color: #0d1216;
+  background-image: none;
+}
+
+/* barra superior estilo HaxBall */
+#main-header {
+  display: flex;
+  align-items: stretch;
+  height: 52px;
+  line-height: 52px;
+  padding: 0;
+  background: #0d1216;
+  border-bottom: 1px solid #244967;
+  font-family: "Open Sans", sans-serif;
+  letter-spacing: .3px;
+}
+
+#main-header > * {
+  margin-right: 0;
+}
+
+#main-header .title {
+  display: flex;
+  align-items: center;
+  height: 52px;
+  padding: 0 22px;
+  background: #244967;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+#main-header .title a,
+#main-header .title a:hover {
+  color: #fff;
+}
+
+#main-header > a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 52px;
+  padding: 0 18px;
+  color: #9fb0bd;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .8px;
+  text-transform: uppercase;
+  transition: color .15s, background-color .15s;
+}
+
+#main-header > a:hover {
+  color: #fff;
+  background: rgba(36, 73, 103, .25);
+}
+
+#main-header > a.active {
+  color: #fff;
+}
+
+#main-header > a.active::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 0;
+  height: 3px;
+  background: #c13535;
+}
+
+/* commandline bar */
+input {
+  outline: none;
+  resize: none;
+  overflow: auto;
+  padding: 5px;
+  border: 2px solid #1b2125;
+  background-color: #1b2125;
+  color: #FFFFFF;
+  -webkit-border-radius: 0px;
+  -moz-border-radius: 0px;
+  border-radius: 0px;
+  border-top-style: solid;
+  border-top-color: #b3413b;
+  border-top-width: 2px;
+}
+
+.commandline {
+  width: 100%;
+  box-sizing: border-box;
+  height: 38px;
+  padding: 0 14px;
+  font-size: 14px !important;
+  letter-spacing: .2px;
+  color: #e6edf3;
+  background: #14191d;
+  border: 1px solid #244967;
+  border-top: 2px solid #c13535;
+  border-radius: 0;
+}
+
+.commandline::placeholder {
+  color: #6f808c;
+}
+
+.commandline:focus {
+  background: #0f1418;
+  border-color: #244967;
+  border-top-color: #c13535;
+}

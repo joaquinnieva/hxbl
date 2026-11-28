@@ -1,0 +1,21 @@
+{
+  "name": "HaxApp",
+  "version": "1.0.0",
+  "description": "HaxApp",
+  "main": "lib/main.js",
+  "scripts": {
+    "start": "electron .",
+    "start:verbose": "electron . --verbose"
+  },
+  "dependencies": {
+    "electron-context-menu": "^3.1.1",
+    "electron-dl": "^3.2.1",
+    "electron-squirrel-startup": "^1.0.0",
+    "electron-window-state": "^5.0.3",
+    "loglevel": "^1.7.1",
+    "source-map-support": "^0.5.19"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0"
+  }
+}
